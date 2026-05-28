@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+/* ── Design tokens (Dark Cinematic direction) ──────────────────── */
+@theme {
+  /* Palette */
+  --color-bg: #0a0a0a;
+  --color-bg-2: #141414;
+  --color-fg: #f5f4ef;
+  --color-muted: #6b6862;
+  --color-line: #1f1d1a;
+  --color-accent: #f5f4ef;
+
+  /* Fonts (assigned by next/font in layout.tsx) */
+  --font-display: var(--font-fraunces);
+  --font-body: var(--font-inter);
+  --font-mono: var(--font-jetbrains);
+
+  /* Keyframes */
+  --animate-marquee: marquee 40s linear infinite;
+  --animate-fade-up: fade-up 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  @keyframes fade-up {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+/* ── Base ──────────────────────────────────────────────────────── */
+html, body {
+  background: var(--color-bg);
+  color: var(--color-fg);
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-fg);
+  color: var(--color-bg);
+}
+
+/* Focus is non-negotiable — never remove the outline, restyle it */
+:focus-visible {
+  outline: 1px solid var(--color-fg);
+  outline-offset: 3px;
+}
+
+/* Reduce motion respectfully */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Utility shortcuts used across components — kept here so they
+   compose well with Tailwind's @apply-less v4 setup */
+.font-display { font-family: var(--font-display), "Times New Roman", serif; font-weight: 300; letter-spacing: -0.03em; }
+.font-mono-label {
+  font-family: var(--font-mono), monospace;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-muted);
+}
