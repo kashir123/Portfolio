@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { SectionHeader } from "./section-header";
 
 export function AboutSection() {
@@ -6,15 +7,14 @@ export function AboutSection() {
       <SectionHeader label="About · 01" />
 
       <div className="grid items-end gap-12 md:grid-cols-[1fr_1.3fr] md:gap-20">
-        <div
-          aria-label="Portrait placeholder — drop your photo into /public/portrait.jpg and replace this div with next/image"
-          className="grid aspect-[4/5] place-items-center border border-[var(--color-line)] bg-[var(--color-bg-2)] text-[var(--color-muted)]"
-          style={{
-            backgroundImage:
-              "repeating-linear-gradient(45deg, transparent 0, transparent 8px, rgba(245,244,239,0.05) 8px, rgba(245,244,239,0.05) 9px)",
-          }}
-        >
-          <span className="font-mono-label">[ portrait ]</span>
+        <div className="relative aspect-[4/5] overflow-hidden">
+          <Image
+            src="/portrait.jpg"
+            alt="Kashir Waseem"
+            fill
+            className="object-cover object-top"
+            priority
+          />
         </div>
 
         <div className="flex flex-col gap-5">

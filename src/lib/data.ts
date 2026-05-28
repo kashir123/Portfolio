@@ -60,7 +60,7 @@ export const data: PortfolioData = {
   phone: "+44 7961 534472",
   linkedin: "linkedin.com/in/kashir-waseem",
   github: "github.com/kashir123",
-  available: "Open to roles · Manchester 3 days/wk workable",
+  available: "Open to roles",
 
   intro:
     "Backend-leaning full-stack engineer with three years building customer-facing fintech platforms in regulated banking. MSc Data Science (Distinction). I write Java, Spring Boot, and React — and care about the boring parts: tests, CI, and code review.",
@@ -69,20 +69,8 @@ export const data: PortfolioData = {
     "Backend engineer. Three years in regulated fintech. Java, Spring Boot, React.",
 
   work: [
-    {
+     {
       n: "01",
-      title: "Digital Onboarding Platform",
-      client: "Meezan Bank · via Systems Limited",
-      year: "2021—2023",
-      tags: ["Java", "Spring Boot", "React", "Fintech"],
-      summary:
-        "Customer-facing onboarding flow used by hundreds of thousands of retail banking customers. Owned features end-to-end: technical design, REST APIs, React UI, and post-launch performance tuning.",
-      role: "Software Engineer · End-to-end ownership",
-      impact: "100k+ users · 99.9% uptime SLA · Regulated environment",
-      stack: ["Java 11", "Spring Boot", "React", "Jest", "Jenkins", "Docker"],
-    },
-    {
-      n: "02",
       title: "Retail Banking Components",
       client: "MCB Bank",
       year: "2020—2021",
@@ -92,6 +80,18 @@ export const data: PortfolioData = {
       role: "Software Engineer · Frontend + API integration",
       impact: "Reusable component system · WCAG-compliant",
       stack: ["React", "Tailwind", "Java", "REST"],
+    },
+    {
+      n: "02",
+      title: "Digital Onboarding Platform",
+      client: "Meezan Bank · via Systems Limited",
+      year: "2021—2023",
+      tags: ["Java", "Spring Boot", "React", "Fintech"],
+      summary:
+        "Customer-facing onboarding flow used by hundreds of thousands of retail banking customers. Owned features end-to-end: technical design, REST APIs, React UI, and post-launch performance tuning.",
+      role: "Software Engineer · End-to-end ownership",
+      impact: "100k+ users · 99.9% uptime SLA · Regulated environment",
+      stack: ["Java 11", "Spring Boot", "React", "Jest", "Jenkins", "Docker"],
     },
     {
       n: "03",
@@ -129,18 +129,30 @@ export const data: PortfolioData = {
       impact: "Distinction · Cloud + ML coursework",
       stack: ["Python", "GCP", "AWS", "Statistical modelling"],
     },
-    {
-      n: "06",
-      title: "Teaching & Mentorship",
-      client: "UET Pakistan",
-      year: "2019—2020",
-      tags: ["Teaching", "Mentorship"],
-      summary:
-        "Mentored 100+ students through software engineering modules as a Teaching & Research Assistant. The teaching habit carried directly into engineering teams: better PR reviews, clearer documentation, better pair programming.",
-      role: "Teaching & Research Assistant",
-      impact: "100+ students mentored",
-      stack: ["Software Engineering", "Algorithms", "Mentorship"],
-    },
+    // {
+    //   n: "05",
+    //   title: "MSc Data Science Capstone",
+    //   client: "University of Hertfordshire",
+    //   year: "2023—2025",
+    //   tags: ["ML", "Cloud", "Distributed Systems"],
+    //   summary:
+    //     "Distinction in MSc Data Science. Coursework spanning distributed systems, cloud computing, machine learning, and statistical modelling — adjacent skills now feeding into backend and platform work.",
+    //   role: "MSc · Distinction",
+    //   impact: "Distinction · Cloud + ML coursework",
+    //   stack: ["Python", "GCP", "AWS", "Statistical modelling"],
+    // },
+    // {
+    //   n: "06",
+    //   title: "Teaching & Mentorship",
+    //   client: "UET Pakistan",
+    //   year: "2019—2020",
+    //   tags: ["Teaching", "Mentorship"],
+    //   summary:
+    //     "Mentored 100+ students through software engineering modules as a Teaching & Research Assistant. The teaching habit carried directly into engineering teams: better PR reviews, clearer documentation, better pair programming.",
+    //   role: "Teaching & Research Assistant",
+    //   impact: "100+ students mentored",
+    //   stack: ["Software Engineering", "Algorithms", "Mentorship"],
+    // },
   ],
 
   services: [
@@ -227,13 +239,13 @@ export const data: PortfolioData = {
         "Strict security, accessibility, and quality standards",
       ],
     },
-    {
-      year: "2019—2020",
-      role: "Teaching & Research Assistant",
-      org: "UET",
-      where: "Pakistan",
-      notes: ["Mentored 100+ students through software engineering modules"],
-    },
+    // {
+    //   year: "2019—2020",
+    //   role: "Teaching & Research Assistant",
+    //   org: "UET",
+    //   where: "Pakistan",
+    //   notes: ["Mentored 100+ students through software engineering modules"],
+    // },
     {
       year: "2016—2020",
       role: "BSc Computer Science · First Class",
@@ -253,28 +265,27 @@ export const data: PortfolioData = {
 
   testimonials: [
     {
-      quote: "Add a quote from a former manager or colleague here.",
-      author: "Name",
-      role: "Title, Company",
-      placeholder: true,
+     quote: "We worked closely on the Meezan Bank project, with me on the QA side. He was genuinely responsive to the issues I raised, quick to reproduce, fix, and turn things around. Which made testing cycles a lot smoother.",
+     author: "Aisha Shafi",
+     role: "Senior SQA Engineer, CAK",
+     placeholder: false,
     },
     {
-      quote:
-        "Add a second testimonial — peer engineer or product manager works well.",
-      author: "Name",
-      role: "Title, Company",
-      placeholder: true,
+      
+      quote: "We worked together on the Meezan Bank project, and he was the kind of engineer you want on a delivery team,solid technical decisions, clean code, and someone who'd dig into a hard problem instead of working around it.",
+      author: "Syed Kamran",
+      role: "Senior Software Engineer, Contour",
+      placeholder: false,
     },
     {
-      quote: "A short one-liner from a mentee or junior you worked with.",
-      author: "Name",
-      role: "Title, Company",
-      placeholder: true,
+        quote: "I worked alongside him on the MCB Bank project. He's a strong problem-solver who communicates clearly and is genuinely reliable when deadlines get tight, easy to collaborate with and someone the rest of the team could lean on.",
+        author: "Ubaid Ullah",
+        role: "Senior Software Engineer, Tkxel",
     },
   ],
 
   metrics: [
-    { k: "3 yrs", v: "Commercial React in regulated fintech" },
+    { k: "5+ yrs", v: "Commercial React in regulated fintech" },
     { k: "100k+", v: "Users on shipped products" },
     { k: "Distinction", v: "MSc Data Science, Hertfordshire" },
     { k: "First Class", v: "BSc Computer Science" },
